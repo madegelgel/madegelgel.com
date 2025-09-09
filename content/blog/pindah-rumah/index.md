@@ -5,7 +5,6 @@ draft = false
 image = 'bryce-canyon.jpg'
 categories = ["Random"]
 description = "Akhirnya,setelah sekian lama berdiskusi dengan diri sendiri saya putuskan untuk memindahkan isi domain ini ke rumah baru."
-slug = "pindah-rumah-baru"
 +++
 
 Akhirnya, setelah sekian lama berdiskusi dengan diri sendiri saya putuskan untuk memindahkan isi domain ini ke rumah baru.

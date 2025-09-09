@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', function() {
         desktopNavContent.classList.remove('hidden');
       } else {
         // Keep hidden on mobile if it was hidden by default
-        // desktopNavContent.classList.add('hidden'); // Only if you want to hide it on mobile by default
+        desktopNavContent.classList.add('hidden');
       }
     });
   }
