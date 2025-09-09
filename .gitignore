@@ -34,3 +34,4 @@ go.work.sum
 .npm-cache
 public/
 .DS_Store
+output/
