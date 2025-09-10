@@ -1,7 +1,7 @@
 {{ define "main" }}
   <article class="prose lg:prose-xl mx-auto">
     <h1 class="text-4xl font-bold text-gray-800 mb-4">{{ .Title }}</h1>
-    <p class="text-sm text-gray-600 mb-4">
+        <p class="text-sm text-gray-600 mb-4">
       Diterbitkan pada 
       {{ $month := .PublishDate.Format "January" }}
       {{ $month_id := "" }}
@@ -19,6 +19,13 @@
       {{ if eq $month "December" }}{{ $month_id = "Desember" }}{{ end }}
       {{ .PublishDate.Format "2" }} {{ $month_id }} {{ .PublishDate.Format "2006" }}
     </p>
+
+    <div>
+      {{ .Content }}
+    </div>
+
+    {{ partial "toc.html" . }}
+
     <div>
       {{ .Content }}
     </div>

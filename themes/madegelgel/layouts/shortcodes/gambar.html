@@ -1,0 +1,18 @@
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" -}}
+{{- $title := .Get "title" -}}
+{{- $caption := .Get "caption" -}}
+{{- $class := .Get "class" -}}
+
+<figure class="shortcode-gambar {{ $class | default "" }}">
+  {{- with $src -}}
+    {{- $image := . -}}
+    {{- if not (strings.HasPrefix . "http") -}}
+      {{- $image = . | relURL -}}
+    {{- end -}}
+    <img src="{{ $image }}" alt="{{ $alt | default "" }}" title="{{ $title | default "" }}">
+  {{- end -}}
+  {{- with $caption -}}
+    <figcaption>{{ . | markdownify }}</figcaption>
+  {{- end -}}
+</figure>
